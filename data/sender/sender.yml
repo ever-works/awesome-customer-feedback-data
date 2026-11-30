@@ -1,0 +1,68 @@
+name: Sender
+description: Sender is a customer feedback tool that helps companies create
+  surveys, forms, and questionnaires to collect customer ideas, suggestions, and
+  complaints. It provides analytics and reporting tools to track customer
+  satisfaction patterns and feedback trends, enabling data-driven product and
+  service improvements.
+source_url: https://sender.net/
+category: Feedback Boards & Voting
+tags:
+  - freemium
+  - API
+  - surveys
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Sender is a consumer feedback tool designed to help businesses and customers
+  communicate effectively. It enables businesses to create customized surveys,
+  forms, and questionnaires to collect insightful customer data.
+
+
+  ## Features
+
+
+  - Customizable surveys and forms
+
+  - Multiple question types
+
+  - Branding options
+
+  - Multichannel distribution
+
+  - Real-time feedback collection
+
+  - Automated follow-ups
+
+  - Data analysis tools
+
+  - Segmentation capabilities
+
+  - Text Analytics
+
+  - Benchmarking
+
+  - Collaborative sharing
+
+  - Real-time notifications
+
+  - Customer satisfaction measurement
+
+  - Actionable insights
+
+
+  ## Pricing
+
+
+  - Free Forever: $0
+
+  - Standard: $8.33/month
+
+
+  ## Deployment
+
+
+  Cloud-based SaaS platform.
+brand: Sender
+updated_at: 2026-11-30 00:40

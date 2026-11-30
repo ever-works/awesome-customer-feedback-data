@@ -1,0 +1,46 @@
+name: Hutwork
+description: Hutwork is project and task management software built for startups,
+  SMBs, mid-market companies, and enterprises. It provides Kanban boards, task
+  dependencies, notifications, file attachments, user permissions, task
+  creation, and calendar view to streamline workflows.
+source_url: https://www.hutwork.com
+category: Product Management Suites
+tags:
+  - task-management
+  - kanban
+  - cloud
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Hutwork is task and project management software tailored for startups, SMBs,
+  mid-market businesses, and enterprises.
+
+
+  ## Key Features
+
+
+  - Notifications
+
+  - Task Dependencies
+
+  - Kanban Boards
+
+  - Tags
+
+  - File Attachments
+
+  - User Permissions
+
+  - Task Creation
+
+  - Calendar View
+
+
+  ## Deployment
+
+
+  Cloud-based SaaS.
+brand: Hutwork
+updated_at: 2026-11-30 00:40

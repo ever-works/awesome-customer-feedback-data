@@ -1,0 +1,63 @@
+name: Office TIMELINE
+description: Office Timeline is a project timeline and Gantt chart tool that
+  helps teams organize projects, execute them more efficiently, save time, and
+  improve productivity. It runs within PowerPoint to create professional-looking
+  timelines and Gantt charts using ready-made templates and customizable styles.
+source_url: https://www.officetimeline.com/
+category: Public Roadmaps
+tags:
+  - timelines
+  - gantt-charts
+  - powerpoint
+featured: false
+markdown: >-
+  ## Overview
+
+
+  Office Timeline is a project timeline and Gantt chart tool designed to help
+  teams better organize projects, execute them more efficiently, save time, and
+  become more productive. It operates as a PowerPoint add-in, making it
+  accessible for client presentations and team updates.
+
+
+  ## Features
+
+
+  - Interactive Timelines
+
+  - User Permissions
+
+  - Multiple Project Views
+
+  - Customizable Templates
+
+  - Reporting And Analytics
+
+  - Customizable Colors And Styles
+
+  - Timeline View
+
+  - Collaboration Tools
+
+
+  ## Pricing
+
+
+  - Basic: $59 Per Year
+
+
+  ## Target Users
+
+
+  - Startups
+
+  - SMBs
+
+  - Mid-Market
+
+  - Enterprises
+brand: Office Timeline
+brand_logo_url: https://www.officetimeline.com/assets/images/logo.svg
+images:
+  - https://www.officetimeline.com/assets/images/officetimeline-screenshot.png
+updated_at: 2026-11-30 00:40

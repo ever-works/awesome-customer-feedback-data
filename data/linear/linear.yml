@@ -1,0 +1,51 @@
+name: Linear
+description: Linear is a sleek, high-speed project management tool crafted for
+  modern software teams. It streamlines issue tracking, sprint planning, and
+  product roadmaps with a minimalist design and intuitive interface. Built for
+  developers, product managers, and agile teams, Linear emphasizes speed,
+  clarity, and seamless collaboration. Pricing includes a free tier at $0 per
+  month with paid upgrades available.
+source_url: https://linear.app/
+category: Product Management Suites
+tags:
+  - issue-tracking
+  - sprint-planning
+  - roadmaps
+  - agile
+markdown: >-
+  ## Overview
+
+
+  Linear is a project management tool built for modern software teams,
+  developers, product managers, and agile teams. It emphasizes speed, clarity,
+  and seamless collaboration.
+
+
+  ## Features
+
+
+  - Budget Management
+
+  - Gantt Charts
+
+  - Kanban Boards
+
+  - Customizable Dashboards
+
+  - Risk Management
+
+  - Notifications And Alerts
+
+  - Milestone Tracking
+
+  - Workflow Automation
+
+
+  ## Pricing
+
+
+  - Free: $0 per month
+
+  - Paid tiers available (contact vendor for details)
+brand: Linear
+updated_at: 2026-11-30 00:40

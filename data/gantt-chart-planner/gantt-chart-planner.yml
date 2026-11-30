@@ -1,0 +1,49 @@
+name: Gantt Chart Planner
+description: Gantt Chart Planner is a Confluence app for creating powerful Gantt
+  charts easily and quickly, with Microsoft Project-like advanced features. It
+  enables effective project planning and progress tracking directly within
+  Confluence. Pricing starts with a free Starter tier at $0 per user, with paid
+  options available.
+source_url: https://marketplace.atlassian.com/
+category: Public Roadmaps
+tags:
+  - gantt-charts
+  - confluence
+  - roadmap-planning
+markdown: >-
+  ## Overview
+
+
+  Gantt Chart Planner is a Confluence application that enables users to create
+  Gantt charts with Microsoft Project-like advanced features for project
+  planning and progress tracking.
+
+
+  ## Features
+
+
+  - Time Tracking
+
+  - Calendar Integration
+
+  - Workload Management
+
+  - Baseline Comparison
+
+  - Collaboration Tools
+
+  - Notifications And Alerts
+
+  - Drag And Drop
+
+  - Dependency Tracking
+
+
+  ## Pricing
+
+
+  - Starter: $0 per user (free tier)
+
+  - Paid tiers available (contact vendor for details)
+brand: Atlassian
+updated_at: 2026-11-30 00:40

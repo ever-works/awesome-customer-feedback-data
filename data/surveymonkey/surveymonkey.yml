@@ -1,0 +1,45 @@
+name: SurveyMonkey
+description: SurveyMonkey is an online survey platform that enables businesses
+  to create and distribute surveys, collect responses, and analyze feedback from
+  customers and stakeholders. It supports customizable templates, question
+  banks, skip logic, and survey logic across startups, SMBs, and enterprises.
+  Pricing starts from $0 per month with a free trial available.
+source_url: https://www.surveymonkey.com/
+category: In-App Feedback Widgets
+tags:
+  - Freemium
+  - Free Plan
+  - API
+featured: false
+markdown: >-
+  ## Overview
+
+
+  SurveyMonkey is an online survey tool for creating, distributing, and
+  analyzing surveys to gather customer and stakeholder feedback.
+
+
+  ## Key Features
+
+
+  - Customizable Templates
+
+  - Question Bank
+
+  - Skip Logic
+
+  - Survey Logic
+
+
+  ## Pricing
+
+
+  Starts from $0 per month. Free trial available.
+
+
+  ## Business Size
+
+
+  Startups, SMBs, Enterprises
+brand: SurveyMonkey
+updated_at: 2026-11-30 00:40
