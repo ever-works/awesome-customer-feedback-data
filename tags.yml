@@ -1,68 +1,118 @@
 - id: feedback-boards
-  name: "Feedback Boards"
+  name: Feedback Boards
 - id: voting
-  name: "Voting"
+  name: Voting
 - id: changelog
-  name: "Changelog"
+  name: Changelog
 - id: api
-  name: "API"
+  name: API
 - id: freemium
-  name: "Freemium"
+  name: Freemium
 - id: feedback-forums
-  name: "Feedback Forums"
+  name: Feedback Forums
 - id: enterprise
-  name: "Enterprise"
+  name: Enterprise
 - id: helpdesk
-  name: "Helpdesk"
+  name: Helpdesk
 - id: roadmaps
-  name: "Roadmaps"
+  name: Roadmaps
 - id: product-management
-  name: "Product Management"
+  name: Product Management
 - id: prioritization
-  name: "Prioritization"
+  name: Prioritization
 - id: paid
-  name: "Paid"
+  name: Paid
 - id: open-source
-  name: "Open Source"
+  name: Open Source
 - id: self-hosted
-  name: "Self-Hosted"
+  name: Self-Hosted
 - id: feedback-widget
-  name: "Feedback Widget"
+  name: Feedback Widget
 - id: roadmap
-  name: "Roadmap"
+  name: Roadmap
 - id: ai-powered
-  name: "AI-Powered"
+  name: AI Powered
 - id: feedback-analytics
-  name: "Feedback Analytics"
+  name: Feedback Analytics
 - id: in-app-feedback
-  name: "In-App Feedback"
+  name: In-App Feedback
 - id: widget
-  name: "Widget"
+  name: Widget
 - id: bug-reporting
-  name: "Bug Reporting"
+  name: Bug Reporting
 - id: public-roadmaps
-  name: "Public Roadmaps"
+  name: Public Roadmaps
 - id: product-roadmaps
-  name: "Product Roadmaps"
+  name: Product Roadmaps
 - id: timeline
-  name: "Timeline"
+  name: Timeline
 - id: surveys
-  name: "Surveys"
+  name: Surveys
 - id: bug-tracking
-  name: "Bug Tracking"
+  name: Bug Tracking
 - id: announcements
-  name: "Announcements"
+  name: Announcements
 - id: product-analytics
-  name: "Product Analytics"
+  name: Product Analytics
 - id: community-feedback
-  name: "Community Feedback"
+  name: Community Feedback
 - id: civic-tech
-  name: "Civic Tech"
+  name: Civic Tech
 - id: idea-management
-  name: "Idea Management"
+  name: Idea Management
 - id: feedback-tracking
-  name: "Feedback Tracking"
+  name: Feedback Tracking
 - id: feature-requests
-  name: "Feature Requests"
+  name: Feature Requests
 - id: integrations
-  name: "Integrations"
+  name: Integrations
+- id: cloud
+  name: Cloud
+- id: roadmapping
+  name: Roadmapping
+- id: feature-prioritization
+  name: Feature Prioritization
+- id: gantt-charts
+  name: Gantt Charts
+- id: confluence
+  name: Confluence
+- id: roadmap-planning
+  name: Roadmap Planning
+- id: task-management
+  name: Task Management
+- id: kanban
+  name: Kanban
+- id: innovation-management
+  name: Innovation Management
+- id: saas
+  name: Saas
+- id: professional-services
+  name: Professional Services
+- id: knowledge-base
+  name: Knowledge Base
+- id: help-widget
+  name: Help Widget
+- id: public-roadmap
+  name: Public Roadmap
+- id: issue-tracking
+  name: Issue Tracking
+- id: sprint-planning
+  name: Sprint Planning
+- id: agile
+  name: Agile
+- id: timelines
+  name: Timelines
+- id: powerpoint
+  name: Powerpoint
+- id: roadmap-voting
+  name: Roadmap Voting
+- id: user-feedback
+  name: User Feedback
+- id: real-time
+  name: Real Time
+- id: project-portfolio-management
+  name: Project Portfolio Management
+- id: ppm
+  name: PPM
+- id: free-plan
+  name: Free Plan
