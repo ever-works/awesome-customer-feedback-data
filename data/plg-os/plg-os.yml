@@ -1,0 +1,52 @@
+name: PLG OS
+description: PLG OS is a product-led growth toolkit for SaaS teams that adds
+  in-app feedback widgets and NPS prompts to a product, next to onboarding
+  flows, referral rewards and gamification.
+source_url: https://www.plgos.com/
+category: In-App Feedback Widgets
+tags:
+  - freemium
+  - API
+  - in-app-feedback
+  - feedback-widget
+  - surveys
+featured: false
+markdown: >-
+  ## Overview
+
+
+  PLG OS lets SaaS teams collect feedback inside the product with embeddable
+  widgets and NPS prompts, shown to the right users at the right moment based
+  on product events.
+
+
+  ## Features
+
+
+  - In-app feedback widget
+
+  - NPS and CSAT prompts
+
+  - Event and segment targeting
+
+  - Onboarding checklists
+
+  - Referral programs with rewards
+
+  - Streaks, points and badges
+
+  - React embeds, REST API and webhooks
+
+
+  ## Pricing
+
+
+  Free to start; paid plans available.
+
+
+  ## Deployment
+
+
+  Cloud-based SaaS platform.
+brand: PLG OS
+updated_at: 2026-12-04 01:00
